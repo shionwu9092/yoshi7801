@@ -17,7 +17,6 @@ export const devicesData: DeviceItem[] = [
 		icon: "material-symbols:laptop-mac-rounded",
 		featured: true,
 		year: "2025",
-		,
 	},
 	{
 		id: "iphone-17",
