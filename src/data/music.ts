@@ -33,7 +33,7 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		id: "WD",
 		title: "White Diamond",
 		artist: "Mineko Yamaoto",
-		cover: "https://https://lambda.vgmtreasurechest.com/soundtracks/hoshizora-no-memoria-hd-music-collection-2020/00%20Front%20display.jpg",
+		cover: "http://p1.music.126.net/f_UYdaROgM2Vye9xYD_JIw==/6057209557730086.jpg?param=130y130",
 		source: "assets/music/url/WinterDiamond.mp3",
 		duration: 284,
 	},
@@ -41,7 +41,7 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		id: "SDGL",
 		title: "Starry Dream ~Gathering the stars of love~",
 		artist: "Haruka Shimostsuki",
-		cover: "https://https://lambda.vgmtreasurechest.com/soundtracks/hoshizora-no-memoria-hd-music-collection-2020/00%20Front%20display.jpg",
+		cover: "http://p1.music.126.net/f_UYdaROgM2Vye9xYD_JIw==/6057209557730086.jpg?param=130y130",
 		source: "assets/music/url/StarryDreamGatheringthestarsoflove.mp3",
 		duration: 318,
 	}
