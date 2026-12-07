@@ -29,4 +29,13 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		source: "/assets/music/url/WhiteEternitySpring.mp3",
 		duration: 420,
 	},
+	{
+		id: "WD",
+		title: "White Diamond",
+		artist: "Mineko Yamaoto",
+		cover: "https://https://lambda.vgmtreasurechest.com/soundtracks/hoshizora-no-memoria-hd-music-collection-2020/00%20Front%20display.jpg",
+		source: "assets/music/url/WinterDiamond.mp3",
+		duration: 284,
+	}
+
 ];
