@@ -48,7 +48,7 @@ export const animeConfig: AnimeConfig = withUserConfig("anime", {
 
 	/** 主数据源选择 */
 	source: {
-		kind: "local",
+		kind: "snapshot",
 		// provider: "bangumi",
 		// file: "bangumi.json",
 		// fetchOnDev: true,
