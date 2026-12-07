@@ -18,7 +18,7 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		title: "White Eternity",
 		artist: "新田恵海",
 		cover: "https://p1.music.126.net/XOR_D3TPLNwCUQGtvN08CQ==/5798824325135738.jpg",
-		source: "public/assets/music/url/WhiteEternity.mp3",
+		source: "assets/music/url/WhiteEternity.mp3",
 		duration: 283,
 	},
 	{
