@@ -19,5 +19,4 @@
   "layout": "masonry",
   "columns": 3,
   "hidden": false
-
 }
