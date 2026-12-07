@@ -1,0 +1,10 @@
+{
+  "title": "AstralAir no Shiroki Towa and FD",
+  "description": "以架空自札幌市的小鎮「月之咲」為舞台，這裡已連續兩年沒有迎來春天。四季都會飄雪但不會積雪，同時伴隨龍捲風、雷擊等異常氣象",
+  "date": "2026-04-10",
+  "location": "日本 ·月之咲 ",
+  "tags": ["gal"],
+  "layout": "masonry",
+  "columns": 3,
+  "hidden": false
+}
