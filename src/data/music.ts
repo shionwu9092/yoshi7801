@@ -14,12 +14,12 @@ import type { TrackDescriptor } from "@/types/musicConfig";
  */
 export const musicTracks: readonly TrackDescriptor[] = [
 	{
-		id: "dazbee",
-		title: "口笛で愛は歌えない",
-		artist: "Dazbee",
-		cover: "assets/images/music/dazbee.webp",
-		source: "/assets/music/url/dazbee.mp3",
-		duration: 241,
+		id: "WE",
+		title: "White Eternity",
+		artist: "新田恵海",
+		cover: "https://p1.music.126.net/XOR_D3TPLNwCUQGtvN08CQ==/5798824325135738.jpg",
+		source: "assets/music/url/WhiteEternity.mp3",
+		duration: 283,
 	},
 	{
 		id: "hitori",
@@ -28,21 +28,5 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		cover: "assets/images/music/hitori.webp",
 		source: "/assets/music/url/hitori.mp3",
 		duration: 253,
-	},
-	{
-		id: "xryx",
-		title: "眩耀夜行",
-		artist: "スリーズブーケ",
-		cover: "assets/images/music/xryx.webp",
-		source: "/assets/music/url/xryx.mp3",
-		duration: 245,
-	},
-	{
-		id: "cl",
-		title: "春雷の頃",
-		artist: "22/7",
-		cover: "assets/images/music/cl.webp",
-		source: "/assets/music/url/cl.mp3",
-		duration: 242,
 	},
 ];
