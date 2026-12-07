@@ -4,7 +4,7 @@ published: 2026-12-04
 description: 这是使用 Yoshi的第一篇博客。
 category: 技术随笔
 tags: [gal, blue archive, steam]
-image: /images/cover/1.webp
+image: cover/1.webp
 pinned: false
 draft: false
 ---
