@@ -70,13 +70,13 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 		homeText: {
 			// 仅在首页 Banner 中显示，标题与副标题会上下居中排列。
 			enable: true,
-			title: "Shirone",
+			title: "Yoshi",
 			subtitle: [
-				"特別なことはないけど、君がいると十分です",
-				"今でもあなたは私の光",
-				"君ってさ、知らないうちに私の毎日になってたよ",
-				"君と話すと、なんか毎日がちょっと楽しくなるんだ",
-				"今日はなんでもない日。でも、ちょっとだけいい日",
+				"對不起，Yoshi君……我……是個壞姐姐",
+				"我永遠喜歡幼刀！",
+				"在春天到來之前，不論何處，我們都可以去哦",
+				"Suzaku Hyper Drrrrrryyyyyy！",
+				"不擅長面對男生的我，卻對Yoshi學長一點也討厭不起來呢。",
 			],
 			typewriter: {
 				// 副标题逐字显示；关闭后直接显示完整副标题。
