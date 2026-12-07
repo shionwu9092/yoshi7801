@@ -36,6 +36,14 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		cover: "https://https://lambda.vgmtreasurechest.com/soundtracks/hoshizora-no-memoria-hd-music-collection-2020/00%20Front%20display.jpg",
 		source: "assets/music/url/WinterDiamond.mp3",
 		duration: 284,
+	},
+	{
+		id: "SDGL",
+		title: "Starry Dream ~Gathering the stars of love~",
+		artist: "Haruka Shimostsuki",
+		cover: "https://https://lambda.vgmtreasurechest.com/soundtracks/hoshizora-no-memoria-hd-music-collection-2020/00%20Front%20display.jpg",
+		source: "assets/music/url/StarryDreamGatheringthestarsoflove.mp3",
+		duration: 318,
 	}
 
 ];
