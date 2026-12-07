@@ -22,11 +22,11 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		duration: 283,
 	},
 	{
-		id: "hitori",
-		title: "ひとり上手",
-		artist: "Kaya",
-		cover: "assets/images/music/hitori.webp",
-		source: "/assets/music/url/hitori.mp3",
-		duration: 253,
+		id: "WES",
+		title: "White Eternity ~ Spring is in the air~ ",
+		artist: "鈴湯",
+		cover: "https://p1.music.126.net/YQSfQV_C20fhuwDD37XJQw==/18732379604386814.jpg",
+		source: "/assets/music/url/WhiteEternitySpring.mp3",
+		duration: 420,
 	},
 ];
