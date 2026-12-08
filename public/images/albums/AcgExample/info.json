@@ -1,9 +1,9 @@
 {
-  "title": "Some lovely pictures",
-  "description": "A local album scanned from this directory.",
-  "date": "2025-08-01",
-  "location": "Local archive",
-  "tags": ["local", "webp", "example"],
+  "title": "Blue archive",
+  "description": "Blue Archive Live 2d Wallpaper.",
+  "date": "2026-11-05",
+  "location": "日本.奇普托斯" ,
+  "tags": ["校園美少女", "青春", "軍事"],
   "layout": "masonry",
   "columns": 3,
   "hidden": false
