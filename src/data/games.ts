@@ -85,6 +85,27 @@ export const gamesData: GameItem[] = [
 		link: "https://www.favo-soft.jp/soft/product/WhiteEternity/index.html",
 		featured: true,  
 
-	}
+	},
+	{
+        id: "AstralAir no Shiroki Towa Fianle",
+		name: "星辰恋曲的白色永恒 Finale",
+		developer: "FAVORITE",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/AstralAirnoShirokiTowafianle-hero.png",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.5,
+		hours: 15,
+		platform: "PC",
+		year: "2017",
+		tags: ["gal"],
+		description:
+			"月之咲迎來了第三年冬天。從前，不分四季，雪一直持續的下著。純白的在空中搖曳飄舞著，但並不會堆積。然而如今它卻已將世界染成了一片銀白。那麼，踏上尋找作為永遠之證——雪的結晶的旅途吧────",
+		link: "https://www.favo-soft.jp/soft/product/AstralAirFinale/index.html",
+		featured: true,  
+    
+	},
+
+
 
 ];
