@@ -44,6 +44,15 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		cover: "http://p1.music.126.net/f_UYdaROgM2Vye9xYD_JIw==/6057209557730086.jpg?param=130y130",
 		source: "assets/music/url/StarryDreamGatheringthestarsoflove.mp3",
 		duration: 318,
+	},
+    {
+       id: "NELS",
+		title: "雪のエルフィンリート ～Never ending love song～",
+		artist: "山本美禰子",
+		cover: "https://p1.music.126.net/YQSfQV_C20fhuwDD37XJQw==/18732379604386814.jpg",
+		source: "assets/music/url/Neverendinglovesong.mp3",
+		duration: 403,
+
 	}
 
 ];
