@@ -42,11 +42,24 @@ export const gamesConfig: GamesConfig = withUserConfig("games", {
 			description: "Action, fighting & shooters",
 		},
 		{
-			key: "casual",
+			key: "Casual",
 			label: "Casual",
 			icon: "material-symbols:extension-outline-rounded",
 			description: "Cozy, casual & party games",
 		},
+		{ 
+		    key:  "Galgame",
+			label: "Galgame",
+			icon: "material-symbols:extension-outline-rounded",
+			description: "視覺小說,文字冒險遊戲",
+		},
+		{
+			key: "Racing",
+			label: "Racing",
+			icon: "material-symbols:extension-outline-rounded",
+			description: "Racing game",
+		}
+
 	],
 	// disabledIds: [],
 });
