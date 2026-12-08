@@ -121,9 +121,26 @@ export const gamesData: GameItem[] = [
 		description:
 			"2012年，住在都市的小河坂洋，回到了出生的故鄉雲雀崎。當他回到帶有他兒時記憶的瞭望台時，洋遇見了持着巨大鐮刀的謎之少女梅婭。她的容貌與過去跟洋很要好的青梅竹馬很相似。少女自稱為死神。鐮刀是用來割除人們的噩夢。洋與梅婭的接觸使他慢慢的記憶起過去的青梅竹馬，且愈來愈想見到她……但是那對洋來說就是一個噩夢。然後到了七夕那一天―――",
 		link: "https://www.favo-soft.jp/soft/product/AstralAirFinale/index.html",
+	},
+    {
+		id: "izuna Kirameku Koi Iroha",
+		name: "牵绊闪耀的恋之伊吕波",
+		developer: "	CRYSTALiA",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/izunaKiramekuKoiIroha.jpg",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.6,
+		hours: 25,
+		platform: "PC",
+		year: "2017",
+		tags: ["gal"],
+		description:
+			"主角三城刀輝是正朝著成為刀鍛冶師之路邁進，叢雲學園的技巧科二年級生。他的祖先是知名鍛冶師，本人也受到來自各方的矚目，卻因為某個理由而遠離鍛冶刀劍，過著埋首於組裝機械的學生生活。某一天，刀輝發現了自稱為三城家守護神的「神明」，就此引領他遇見命運般的邂逅。「我希望由你打造我專屬的刀」藉由刀劍與她們結下的羈絆。是刀鍛冶師與劍士，也是男人與女人，締結特殊羈絆的故事就此揭開序幕。",
+		link: "https://crystalia.amusecraft.com/mekuiro/",
 		 
-
 	}
+
 
 
 
