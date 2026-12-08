@@ -105,6 +105,25 @@ export const gamesData: GameItem[] = [
 		featured: true,  
     
 	},
+	{
+    id: "Wish upon a shooting star",
+		name: "星空的记忆 -Wish upon a shooting star",
+		developer: "FAVORITE",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/Wishupotashootingstar.jpg",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.7,
+		hours: 20,
+		platform: "PC",
+		year: "2009",
+		tags: ["gal"],
+		description:
+			"2012年，住在都市的小河坂洋，回到了出生的故鄉雲雀崎。當他回到帶有他兒時記憶的瞭望台時，洋遇見了持着巨大鐮刀的謎之少女梅婭。她的容貌與過去跟洋很要好的青梅竹馬很相似。少女自稱為死神。鐮刀是用來割除人們的噩夢。洋與梅婭的接觸使他慢慢的記憶起過去的青梅竹馬，且愈來愈想見到她……但是那對洋來說就是一個噩夢。然後到了七夕那一天―――",
+		link: "https://www.favo-soft.jp/soft/product/AstralAirFinale/index.html",
+		 
+
+	}
 
 
 
