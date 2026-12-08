@@ -60,7 +60,14 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		cover: "https://p1.music.126.net/YQSfQV_C20fhuwDD37XJQw==/18732379604386814.jpg",
 		source: "assets/music/url/WhiteEternityMemoriesintheair.mp3",
 		duration: 326,
-
+    },
+	{
+       id: "SNU",
+		title: "櫻ノ詩 - Piano Vocal ver -",
+		artist: "Hana",
+		cover: "http://p2.music.126.net/kdIuvWZBQg93OTeV7b1YdA==/109951166926766723.jpg?param=130y130",
+		source: "assets/music/url/SakuranoUtaPianoVer.mp3",
+		duration: 240,
 
 	}
 
