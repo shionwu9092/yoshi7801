@@ -125,7 +125,7 @@ export const gamesData: GameItem[] = [
     {
 		id: "izuna Kirameku Koi Iroha",
 		name: "牵绊闪耀的恋之伊吕波",
-		developer: "	CRYSTALiA",
+		developer: "CRYSTALiA",
 		category: "gal",
 		status: "completed",
 		cover: "assets/games/izunaKiramekuKoiIroha.jpg",
@@ -138,9 +138,81 @@ export const gamesData: GameItem[] = [
 		description:
 			"主角三城刀輝是正朝著成為刀鍛冶師之路邁進，叢雲學園的技巧科二年級生。他的祖先是知名鍛冶師，本人也受到來自各方的矚目，卻因為某個理由而遠離鍛冶刀劍，過著埋首於組裝機械的學生生活。某一天，刀輝發現了自稱為三城家守護神的「神明」，就此引領他遇見命運般的邂逅。「我希望由你打造我專屬的刀」藉由刀劍與她們結下的羈絆。是刀鍛冶師與劍士，也是男人與女人，締結特殊羈絆的故事就此揭開序幕。",
 		link: "https://crystalia.amusecraft.com/mekuiro/",
+		featured: true,   
+		},
+	{
+		id: "izuna Kirameku Koi Iroha FD",
+		name: "共结情缘的剑舞恋曲 -椿恋歌-",
+		developer: "CRYSTALiA",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/1.jpg",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.9,
+		hours: 15,
+		platform: "PC",
+		year: "2019",
+		tags: ["gal"],
+		description:
+			"鍛刀匠主角三城刀輝與學園最強的年上青梅竹馬「朱雀院椿」。既以刃道夥伴的身份、也以戀人的關係建立起了堅固的羈絆，並朝著二人的未來邁出嶄新的一步。",
+		link: "https://crystalia.amusecraft.com/tsubaki/index.html",
 		featured: true,  
-		 
+	},
+	{
+		id: "Eternal Heart",
+		name: "星空的记忆 Eternal Heart",
+		developer: "FAVORITE",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/280.webp",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.8,
+		hours: 10,
+		platform: "PC",
+		year: "2010",
+		tags: ["gal"],
+		description:
+			"《星空的記憶 -流星下的願景-》和《星空的記憶 永恆之心》的合集版本《星空的記憶 COMPLETE》（日語：星空のメモリア COMPLETE）於2010年11月26日由FAVORITE發行。。",
+		link: "https://www.favo-soft.jp/soft/product/EternalHeart/index.htm",
+		featured: true, 
+	},
+    {
+		id: "The Spark of Love Amidst the Swaying Crimson Moon",
+		name: "红月摇曳的恋之星火",
+		developer: "CRYSTALiA",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/2.webp",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.8,
+		hours: 20,
+		platform: "PC",
+		year: "2020",
+		tags: ["gal"],
+		description:
+			"《「刃道」——那是204X年的日本最熱門的，以真劍來進行比試的近未來運動競技。而就在今年，有兩位少女入學到了這個以教導刃道為主的學校「叢雲學園」。她們一人雖然粗放但充滿著熱情，並且其體內蘊涵著莫大力量在刀刃上釋放的風嶺雪月花。而另一人則是聰明伶俐，擁有著縝密的思考以及天才般的劍術領悟力的朱雀院紅葉。",
+		link: "https://crystalia.amusecraft.com/yureaka/index.html",
+		featured: true, 
+	},
+	{
+		id: "Blue Archive",
+		name: "Blue Archive",
+		developer: "NEXON",
+		category: "role",
+		status: "playing",
+		cover: "assets/games/bluearchive.webp",
+		icon: "material-symbols:widgets-rounded",
+		rating: 3.8,
+		hours: 1200 ,
+		platform: "PC.Ios.Andriod",
+		year: "2021",
+		tags: ["role"] ,
+		description:
+			"玩家將扮演聯邦搜查社團「夏萊」的顧問老師，在巨大學園都市「奇普托斯」帶領持槍少女學生解決各種事件。",
+		link: "https://www.nexon.com/main/en/Blue%20Archive/details",
 	}
+	
+
 
 
 
