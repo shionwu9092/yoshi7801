@@ -18,28 +18,36 @@ export interface FriendItem {
 export const friendsData: FriendItem[] = [
 	{
 		id: 1,
-		title: "Mizuki",
-		imgurl: "https://avatars.githubusercontent.com/u/225602409?v=4&s=640",
-		desc: "Another Fuwari-based blog theme with docs",
-		siteurl: "https://mizuki.mysqil.com",
-		tags: ["Blog", "Theme"],
+		title: "颜",
+		imgurl: "https://avatars.akamai.steamstatic.com/ea8069f705b711573900f11fcab3240c9587e14d_full.jpg",
+		desc: "帮我修改少少blog,ty",
+		siteurl: "https://steamcommunity.com/id/rainyan/",
+		tags: ["Blog", "Theme","Friends"],
 	},
 	{
 		id: 2,
-		title: "Astro",
-		imgurl: "https://avatars.githubusercontent.com/u/44914786?v=4&s=640",
-		desc: "The web framework for content-driven websites",
-		siteurl: "https://astro.build",
-		tags: ["Framework"],
+		title: "Sayorii",
+		imgurl: "https://shared.fastly.steamstatic.com/community_assets/images/items/3882350/bbb91f4f970f7f5632e71e1f1fa2d83fe6a14aaa.gif",
+		desc: "My best friends",
+		siteurl: "https://steamcommunity.com/profiles/76561199086289865",
+		tags: ["Friends","cs"],
 	},
 	{
 		id: 3,
-		title: "Material 3",
-		imgurl: "https://avatars.githubusercontent.com/u/19478152?v=4&s=640",
-		desc: "Material Design 3 — the next generation of Material Design",
-		siteurl: "https://m3.material.io",
-		tags: ["Design"],
+		title: "ik",
+		imgurl: "https://avatars.fastly.steamstatic.com/aeea1b2f48f214ff2a2cd0d36d5b06c86fd61756_full.jpg",
+		desc: "帮人不少的朋友",
+		siteurl: "https://steamcommunity.com/id/akiby/",
+		tags: ["cs","friends"],
 	},
+    {
+		id: 4,
+		title: "Enny(Terpe)",
+		imgurl: "https://avatars.fastly.steamstatic.com/f03af84d17a6baac54d4d69ef5041dc0689f5191_full.jpg",
+		desc: "好的广东朋友",
+		siteurl: "https://steamcommunity.com/profiles/76561198424590857/",
+		tags: ["cs","best friends"],
+	}
 ];
 
 // 获取所有友情链接数据（稳定顺序，测试可复现）
