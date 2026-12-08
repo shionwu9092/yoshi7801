@@ -1,6 +1,6 @@
 ---
 title: 星辰恋曲的白色永恒和FD的评价
-published: 2026-12-04
+published: 2026-12-08
 description: 评价文。
 category: gal
 tags: [gal, 星辰恋曲的白色永恒, steam]
