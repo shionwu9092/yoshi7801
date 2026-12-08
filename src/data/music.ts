@@ -52,7 +52,18 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		cover: "https://p1.music.126.net/YQSfQV_C20fhuwDD37XJQw==/18732379604386814.jpg",
 		source: "assets/music/url/Neverendinglovesong.mp3",
 		duration: 403,
+    },
+	{
+		id: "WEMA",
+		title: "White Eternity ～Memories in the air～ (10th Anniversary Re-mix)",
+		artist: "新田恵海",
+		cover: "https://p1.music.126.net/YQSfQV_C20fhuwDD37XJQw==/18732379604386814.jpg",
+		source: "assets/music/url/WhiteEternityMemoriesintheair.mp3",
+		duration: 326,
+
 
 	}
+
+
 
 ];
