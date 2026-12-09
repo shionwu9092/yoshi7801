@@ -82,7 +82,7 @@ export const friendsData: FriendItem[] = [
 	},
 	{
 		id: 9,
-		title: "𝑺𝒌𝒂𝒅𝒊°",
+		title: "KraNzAcmvolrI(Kaza)",
 		imgurl: "https://avatars.fastly.steamstatic.com/673102c008a305130132857beafae212956910cc_full.jpg",
 		desc: "cs pro,gal玩家,異環加藍色星源",
 		siteurl: "https://steamcommunity.com/profiles/76561198849539738/",
