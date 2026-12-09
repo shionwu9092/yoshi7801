@@ -69,6 +69,22 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		source: "assets/music/url/SakuranoUtaPianoVer.mp3",
 		duration: 240,
 
+	},
+	{ 
+		 id: "YHRH",
+		title: "Yumezinohana",
+		artist: "Hina:Ryo Hirohashi",
+		cover: "/assets/cover/hina.webp",
+		source: "assets/music/url/YumezinohanaHinaRyoHirohashi.mp3",
+		duration: 192,
+	},
+	{
+		id: "FCAS",
+		title: "Flower Crown As A Cornerstone (10th Anniv. Ver.)",
+		artist: "Roselia",
+		cover: "http://p1.music.126.net/adjJyCDVMIZpPpXazn8T1g==/109951173687979880.jpg?param=130y130",
+		source: "assets/music/url/Flowercrownasacornerstone.mp3",
+		duration: 247 ,
 	}
 
 
