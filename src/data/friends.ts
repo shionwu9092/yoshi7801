@@ -47,6 +47,14 @@ export const friendsData: FriendItem[] = [
 		desc: "好的广东朋友",
 		siteurl: "https://steamcommunity.com/profiles/76561198424590857/",
 		tags: ["cs","best friends"],
+	},
+	{
+		id: 5,
+		title: "水音ちゆき",
+		imgurl: "https://scontent.fhkg1-2.fna.fbcdn.net/v/t39.30808-1/927345026_122210054258594854_4888673978470924706_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s200x200&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1d2534&_nc_ohc=pPu-aLNM-WEQ7kNvwFq0yDB&_nc_oc=Adq2UDssfKkB2oREzstbBmEVApF0XTnbdTF1JzSE3MOkGWsv1dZm60XwHqHyfPArP0M&_nc_zt=24&_nc_ht=scontent.fhkg1-2.fna&_nc_gid=UsewFST0o6UVFLVhSZUHDw&_nc_ss=7b3a8&oh=00_AQVtZlJ7u1od43ZFXGjv1n96wS5SYa767PZvtU0DMtJWew&oe=6B1EA546",
+		desc: "Gal女玩家",
+		siteurl: "https://www.facebook.com/meru.nya.2025?locale=zh_HK",
+		tags: ["gal","friends"],
 	}
 ];
 
