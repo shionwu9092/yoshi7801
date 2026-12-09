@@ -55,7 +55,41 @@ export const friendsData: FriendItem[] = [
 		desc: "Gal女玩家",
 		siteurl: "https://www.facebook.com/meru.nya.2025?locale=zh_HK",
 		tags: ["gal","friends"],
+	},
+	{
+		id: 6,
+		title: "Exceeda Fa",
+		imgurl: "https://scontent.fhkg1-1.fna.fbcdn.net/v/t39.30808-6/710827600_1027796819830976_8548559456806172049_n.jpg?stp=dst-jpg_tt6&cstp=mx961x962&ctp=s961x962&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=u9kqeqhd5gsQ7kNvwH5z1xJ&_nc_oc=AdqwgYczKLli1IjyI6EM2fJbS0vUSo8RbvDRI8bo1MAGodmmrEMbTL_pIPM1hOsUBvc&_nc_zt=23&_nc_ht=scontent.fhkg1-1.fna&_nc_gid=7xP6yw5NNYZ0z6JYVTFubg&_nc_ss=7b3a8&oh=00_AQXce_LYD0V3t0NpA60zlkU95Oy8XPkfND1_PDp9kkGhPQ&oe=6B1EA032",
+		desc: "BA玩家，gal玩家",
+		siteurl: "https://www.facebook.com/exceeda.fa#",
+		tags: ["gal","friends"],
+	},
+    {
+		id: 7,
+		title: "綾波柚",
+		imgurl: "https://scontent.fhkg1-1.fna.fbcdn.net/v/t39.30808-1/932172788_2220835902119121_6009093526310818141_n.jpg?stp=dst-jpg_tt6&cstp=mx450x456&ctp=s200x200&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e99d92&_nc_ohc=zgBac8NbHr0Q7kNvwHGpTH1&_nc_oc=Adoq63RxeBjSuAzo5lEUJMbcAmOonjF54AtsQUKdQ310rYWijXuxa7igsFiSPS0hZIU&_nc_zt=24&_nc_ht=scontent.fhkg1-1.fna&_nc_gid=2F1P5lht8TH25Xp9gM_I6g&_nc_ss=7b3a8&oh=00_AQVoJDQDQ70pR3QKn1UhEZrZcMoOgvJwN-f_bzDPs-gbEw&oe=6B1EB188",
+		desc: "終末地玩家，gal玩家，酪梨控",
+		siteurl: "https://www.facebook.com/ling.bo.you",
+		tags: ["gal","friends"],
+	},
+	{
+		id: 8,
+		title: "𝑺𝒌𝒂𝒅𝒊°",
+		imgurl: "https://avatars.fastly.steamstatic.com/97d0be4035c46ee44251637aaf949190cdab13d6_full.jpg",
+		desc: "cs pro,三角洲",
+		siteurl: "https://steamcommunity.com/profiles/76561198806841201/",
+		tags: ["cs","best friends"],
+	},
+	{
+		id: 9,
+		title: "𝑺𝒌𝒂𝒅𝒊°",
+		imgurl: "https://avatars.fastly.steamstatic.com/673102c008a305130132857beafae212956910cc_full.jpg",
+		desc: "cs pro,gal玩家,異環加藍色星源",
+		siteurl: "https://steamcommunity.com/profiles/76561198849539738/",
+		tags: ["cs","best friends"],
 	}
+	
+	
 ];
 
 // 获取所有友情链接数据（稳定顺序，测试可复现）
