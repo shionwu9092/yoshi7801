@@ -210,7 +210,78 @@ export const gamesData: GameItem[] = [
 		description:
 			"玩家將扮演聯邦搜查社團「夏萊」的顧問老師，在巨大學園都市「奇普托斯」帶領持槍少女學生解決各種事件。",
 		link: "https://www.nexon.com/main/en/Blue%20Archive/details",
+	},
+	{
+		id: "Mario Kart 8 Delexe",
+		name: "Mario Kart 8",
+		developer: "Nintendo",
+		category: "role",
+		status: "completed",
+		cover: "assets/games/mariokart8.avif",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.5,
+		hours: 340 ,
+		platform: "Switch",
+		year: "2017",
+		tags: ["Racing"] ,
+		description:
+			"《瑪利歐賽車8 豪華版》於任天堂Switch上發售，並收錄《瑪利歐賽車8》的所有追加下載內容。本作亦新增了角色、賽道地圖、車輛及組件等新元素。遊戲中能同時持有的道具數量增加至兩個。對戰模式增加新規則，並新增專用對戰賽道。遊戲中也加入輔助玩家的「智能駕駛」功能，使車輛能不偏離賽道。",
+		link: "https://www.nintendo.com/hk/switch/mario_kart_8_deluxe/?srsltid=AY6E962xm-dzyVQ4rGQaf_jbExUpRjrcFNMLrM3lHAX-rdJbdSDTDudu",
+		featured: true, 
+	},
+	{
+		id: "Mario Kart 7",
+		name: "Mario Kart 7",
+		developer: "Nintendo",
+		category: "Racing",
+		status: "completed",
+		cover: "assets/games/mariokart7.jpg",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.3,
+		hours: 600 ,
+		platform: "3ds",
+		year: "2011",
+		tags: ["Racing"] ,
+		description:
+			"在《瑪利歐賽車7》裡，隨著賽道的類型玩家可以到空中和水底進行更廣大的賽車競賽了，在空中展開滑翔翼滑翔、在水底使用螺旋槳推進等等，為遊戲添加更新鮮又更能享受裸視3D功能的遊戲設計。",
+		link: "https://www.nintendo.com/hk/mk7/?srsltid=AY6E9608YRyt5Nhm64OFqkFU9KhyRYESS4qxJ0IaR163ugddSu7fEltN",
+	},
+	{
+		id: "Night Reincarnation",
+		name: "樱花，萌放。-as the Night's, Reincarnation-",
+		developer: "FAVORITE",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/nightrecation.jpg",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.1,
+		hours: 25 ,
+		platform: "pc",
+		year: "2019",
+		tags: ["gal"] ,
+		description:
+			"——這是「魔法少女」的故事。許久以前，幾個特別的女孩子——「魔法少女」拯救了人類的未來。",
+		link: "https://www.favo-soft.jp/soft/product/sakura/",
+	},
+	{
+		id: "creative",
+		name: "常轨脱离Creative",
+		developer: "MADOSOFT",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/HamidashiCreativer.jpg",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.9,
+		hours: 35 ,
+		platform: "pc",
+		year: "2020",
+		tags: ["gal"] ,
+		description:
+			"玩家所扮演的是本作的主角和泉智宏。基本上玩家在遊玩的時候都需閱覽螢幕上所顯示的文本和聆聽遊戲發出的聲音，用以了解故事情節和人物之間的對話[3]。",
+		link: "https://offtherailscn.com/",
 	}
+
+	
 	
 
 
