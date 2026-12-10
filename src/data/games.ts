@@ -298,7 +298,60 @@ export const gamesData: GameItem[] = [
 			"玩家所扮演的是本作的主角和泉智宏。基本上玩家在遊玩的時候都需閱覽螢幕上所顯示的文本和聆聽遊戲發出的聲音，用以了解故事情節和人物之間的對話[3]。",
 		link: "https://offtherailscn.com/",
 		featured: true, 
-	}
+	},
+	{
+			id: "colourfulword1",
+		name: "五彩斑斓的世界",
+		developer: "FAVORITE",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/colourworld1.webp",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.5,
+		hours: 20 ,
+		platform: "pc",
+		year: "2011",
+		tags: ["gal"] ,
+		description:
+			"本作的舞台設定於港口城市「風津之濱」，從被稱作「鹿野上悠馬」的主人公的視角展開。主人公是當地學校的學生。",
+		link: "https://www.favo-soft.jp/soft/product/world/index.htm",
+	},
+    {
+			id: "colourfulword2",
+		name: "五彩斑斓的曙光",
+		developer: "FAVORITE",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/colourworld2.png",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.8,
+		hours: 15 ,
+		platform: "pc",
+		year: "2012",
+		tags: ["gal"] ,
+		description:
+			"本作是《世界》的Fan disc，包含了「五彩斑斕的世界」原書本世界的各個女主角的後續故事、新生「五彩斑斕的世界」主人公與二階堂真紅的後續故事，以及本篇故事前二階堂藍與鹿野上悠馬的故事。",
+		link: "https://www.favo-soft.jp/soft/product/Hikari/index.htm",
+	},
+	{
+			id: "colourfulword3",
+		name: "映入红瞳的世界",
+		developer: "FAVORITE",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/colourworld3.webp",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.7,
+		hours: 12 ,
+		platform: "pc",
+		year: "2015",
+		tags: ["gal"] ,
+		description:
+			"本作設定於主人公救下真紅之後的數年。主人公成爲了一位作家，將自己於《世界》《曙光》中的故事寫成小説出版，獲得了成功。",
+		link: "https://www.favo-soft.jp/soft/product/WorldsEndLove/index.html",
+	},
+	
+
     
 	
 	
