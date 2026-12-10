@@ -280,8 +280,26 @@ export const gamesData: GameItem[] = [
 			"玩家所扮演的是本作的主角和泉智宏。基本上玩家在遊玩的時候都需閱覽螢幕上所顯示的文本和聆聽遊戲發出的聲音，用以了解故事情節和人物之間的對話[3]。",
 		link: "https://offtherailscn.com/",
 		featured: true, 
+	},
+	{
+		id: "creativefd",
+		name: "常轨脱离Creative凸",
+		developer: "MADOSOFT",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/header.jpg",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.6,
+		hours: 15 ,
+		platform: "pc",
+		year: "2022",
+		tags: ["gal"] ,
+		description:
+			"玩家所扮演的是本作的主角和泉智宏。基本上玩家在遊玩的時候都需閱覽螢幕上所顯示的文本和聆聽遊戲發出的聲音，用以了解故事情節和人物之間的對話[3]。",
+		link: "https://offtherailscn.com/",
+		featured: true, 
 	}
-
+    
 	
 	
 
