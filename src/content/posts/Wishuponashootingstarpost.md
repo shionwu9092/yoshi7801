@@ -3,7 +3,7 @@ title: 星空的记忆 -Wish upon a shooting star和Eternal Heart的评价
 published: 2026-12-11
 description: 评价文。
 category: gal
-tags: [gal, 星辰恋曲的白色永恒, steam]
+tags: [gal, 星空的记忆, steam]
 image: cover/4.png
 pinned: false
 draft: false
