@@ -85,6 +85,14 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		cover: "http://p1.music.126.net/adjJyCDVMIZpPpXazn8T1g==/109951173687979880.jpg?param=130y130",
 		source: "assets/music/url/Flowercrownasacornerstone.mp3",
 		duration: 247 ,
+	},
+	{
+		id: "FB",
+		title: "Flashbacker",
+		artist: "結束バンド",
+		cover: "http://p1.music.126.net/dqzbrDjhtm4p9zoeCAGByA==/109951168110209473.jpg?param=177y177",
+		source: "assets/music/url/Flashbacker.mp3",
+		duration: 275 ,
 	}
 
 
