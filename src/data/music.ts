@@ -123,7 +123,7 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		title: "World Is Mine (Kaguya&Yachiyo Runami Ver.) [Cpk! Remix]",
 		artist: "ryo, Kaguya(cv.Yuko Natsuyoshi), Cosmic Princess Kaguya!, Yachiyo Runami(cv.Saori Hayami)",
 		cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/1b/50/b31b50d3-c70b-3272-bfea-e370638593b3/4550752693389_cover.png/316x316bb.webp",
-		source: "assets/music/url/WorldIsMine .mp3",
+		source: "assets/music/url/WorldIsMine.mp3",
 		duration: 226 ,
 	},
 
