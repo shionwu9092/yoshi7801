@@ -126,7 +126,22 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		source: "assets/music/url/WorldIsMine.mp3",
 		duration: 226 ,
 	},
-
+    {
+		id: "RA",
+		title: "Remember Again",
+		artist: "Iroha:Misato Fukuen",
+		cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/da/3e/dada3e50-7ddf-125d-2358-f069e558cdaf/PA00233503_0_257221_jacket.jpg/316x316bb.webp",
+		source: "assets/music/url/RememberAgain.mp3",
+		duration: 228 ,
+	},
+	{
+		id: "KKS",
+		title: "Kira Kira Star!",
+		artist: "Poppin'Party",
+		cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/85/33/e8853391-a1a0-6750-c256-dcee6ccf72ec/198704404634_Cover.jpg/316x316bb.webp",
+		source: "assets/music/url/KiraKiraStar.mp3",
+		duration: 275 ,
+	},
 
 
 
