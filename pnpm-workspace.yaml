@@ -45,6 +45,7 @@ minimumReleaseAge: 1440
 allowBuilds:
   "@parcel/watcher": true
   esbuild: true
+  pnpm: set this to true or false
   sharp: true
   swup: true
   workerd: true

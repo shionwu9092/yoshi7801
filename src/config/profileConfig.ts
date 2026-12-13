@@ -23,9 +23,17 @@ export const profileConfig: ProfileConfig = withUserConfig("profile", {
 			url: "https://steamcommunity.com/id/Sayuri8802/",
 		},
 		{
-			name: "Facebook",
-			icon: "fa7-brands:Facebook",
-			url: "https://www.facebook.com/profile.php?id=61596941354174",
+			name: "Bilibili",
+			icon: "fa6-brands:bilibili",
+			url: "https://space.bilibili.com/1834893926?spm_id_from=333.1007.0.0",
 		},
+		{
+			name: "facebook",
+			icon: "fa6-brands:facebook",
+			url: "https://www.facebook.com/profile.php?id=61596941354174&locale=zh_HK",
+		},
+		
+		
+		
 	],
 });
