@@ -24,22 +24,22 @@ export const profileConfig: ProfileConfig = withUserConfig("profile", {
 		},
 		{
 			name: "Bilibili",
-			icon: "fa6-brands:bilibili",
+			icon: "fa7-brands:bilibili",
 			url: "https://space.bilibili.com/1834893926?spm_id_from=333.1007.0.0",
 		},
 		{
 			name: "facebook",
-			icon: "fa6-brands:facebook",
+			icon: "fa7-brands:facebook",
 			url: "https://www.facebook.com/profile.php?id=61596941354174&locale=zh_HK",
 		},
 		{
 			name: "youtube",
-			icon: "fa6-brands:youtube",
+			icon: "fa7-brands:youtube",
 			url: "https://www.youtube.com/@Yoshi7801",
 		},
 		{
 			name: "Discord",
-			icon: "fa6-brands:discord",
+			icon: "fa7-brands:discord",
 			url: "https://discord.com/yoshi7801",
 		},
 		
