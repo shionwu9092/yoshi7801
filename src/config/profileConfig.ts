@@ -32,7 +32,16 @@ export const profileConfig: ProfileConfig = withUserConfig("profile", {
 			icon: "fa6-brands:facebook",
 			url: "https://www.facebook.com/profile.php?id=61596941354174&locale=zh_HK",
 		},
-		
+		{
+			name: "youtube",
+			icon: "fa6-brands:youtube",
+			url: "https://www.youtube.com/@Yoshi7801",
+		},
+		{
+			name: "Discord",
+			icon: "fa6-brands:discord",
+			url: "https://discord.com/yoshi7801",
+		},
 		
 		
 		
