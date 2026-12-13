@@ -87,7 +87,16 @@ export const friendsData: FriendItem[] = [
 		desc: "cs pro,gal玩家,異環加藍色星源",
 		siteurl: "https://steamcommunity.com/profiles/76561198849539738/",
 		tags: ["cs","best friends"],
-	}
+	},
+	{
+		id: 10,
+		title: "Flandre",
+		imgurl: "https://blog.flandreqwq.moe/uploads/de44dcb6-5bbf-488f-ba1a-9dfd5af922d1.webp",
+		desc: "cs pro,gal玩家",
+		siteurl: "https://blog.flandreqwq.moe/",
+		tags: ["cs","best friends"],
+	},
+	
 	
 	
 ];
