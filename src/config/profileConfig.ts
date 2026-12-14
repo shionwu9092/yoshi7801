@@ -40,7 +40,7 @@ export const profileConfig: ProfileConfig = withUserConfig("profile", {
 		{
 			name: "Discord",
 			icon: "fa7-brands:discord",
-			url: "https://discord.com/yoshi7801",
+			url: "https://discord.com/users/yoshi7801",
 		},
 		
 		
