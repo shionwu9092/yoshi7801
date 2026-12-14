@@ -494,6 +494,43 @@ export const gamesData: GameItem[] = [
 		link: "https://store.nintendo.com.hk/70010000009372",
 		featured: true,
 	},
+	{
+		id: "魔女的夜宴",
+		name: "魔女的夜宴",
+		developer: "Yuzusoft",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/sabbatofthewitch.jpg",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.5,
+		hours:  50,
+		platform: "pc",
+		year: "2015",
+		tags: ["gal"] ,
+		description:
+			"帆秋修二有一个秘密：他拥有一种神秘的力量，能够感知他人的情感。 修二的同班同学绫地宁宁同样怀有一个沉重的秘密：她会随机经历强烈的性兴奋期，这是她无法控制的。",
+		link: "https://hikarifield.co.jp/sothewitch/",
+		
+	},
+	{
+		id: "DRACU-RIOT!",
+		name: "DRACU-RIOT!",
+		developer: "Yuzusoft",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/dr.jpg",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.8,
+		hours:  51,
+		platform: "pc",
+		year: "2012",
+		tags: ["gal"] ,
+		description:
+			"故事从六浦雄人陪同朋友前往阿库亚伊甸——一座赌博与色情产业合法的人工岛城市——度假开始。",
+		link: "https://www.yuzu-soft.com/ja/dracuriot.html",
+		featured: true,
+	},
+	
 	
 
 	
