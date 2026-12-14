@@ -142,6 +142,31 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		source: "assets/music/url/KiraKiraStar.mp3",
 		duration: 275 ,
 	},
+	{
+		id: "FBA",
+		title: "FIRE BIRD",
+		artist: "Roselia",
+		cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/81/6e/05816e97-59fa-da2e-faa1-550304d1bc89/198704389368_Cover.jpg/316x316bb.webp",
+		source: "assets/music/url/FIREBIRD.mp3",
+		duration: 324 ,
+	},
+    {
+		id: "NAT",
+		title: "Neo-Aspect",
+		artist: "Roselia",
+		cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/81/6e/05816e97-59fa-da2e-faa1-550304d1bc89/198704389368_Cover.jpg/316x316bb.webp",
+		source: "assets/music/url/NeoAspect.mp3",
+		duration: 310 ,
+	},
+	{
+		id: "PIE",
+		title: "Promise ",
+		artist: "Roselia",
+		cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/81/6e/05816e97-59fa-da2e-faa1-550304d1bc89/198704389368_Cover.jpg/316x316bb.webp",
+		source: "assets/music/url/Promise.mp3",
+		duration: 304 ,
+	}
+
 
 
 
