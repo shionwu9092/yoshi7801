@@ -530,8 +530,79 @@ export const gamesData: GameItem[] = [
 		link: "https://www.yuzu-soft.com/ja/dracuriot.html",
 		featured: true,
 	},
-	
-	
+	{
+		id: "巧可甜恋1",
+		name: "巧可甜恋1",
+		developer: "Cabbage Soft",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/amairochocolate1.webp",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.7,
+		hours:  11,
+		platform: "pc",
+		year: "2020",
+		tags: ["gal"] ,
+		description:
+			"季節為秋。在那樹葉開始發黃的時節，少年來到了夕渚鎮。少年最初遇到的，是一位獨自發傳單的可愛貓耳女僕。",
+		link: "https://cabbage-soft.com/products/amachoco/",
+		featured: true,
+	},
+	{
+		id: "巧可甜恋2",
+		name: "巧可甜恋2",
+		developer: "Cabbage Soft",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/amairochocolate2.webp",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.9,
+		hours:  16,
+		platform: "pc",
+		year: "2021",
+		tags: ["gal"] ,
+		description:
+			"快樂的聖誕節後的第二天，少年邂逅了一位迷路少女。少女正在尋找鎮上罕見的和風糕點店。將少女送到目的地後，少年二人受到了來自少女姐姐：店長的迎接，同時，少年也察覺到了一件事情。",
+		link: "https://cabbage-soft.com/products/amachoco2/",
+		featured: true,
+	},
+	{
+		id: "巧可甜恋3",
+		name: "巧可甜恋3",
+		developer: "Cabbage Soft",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/amairochocolate3.webp",
+		icon: "material-symbols:widgets-rounded",
+		rating: 5.0,
+		hours:  13,
+		platform: "pc",
+		year: "2023",
+		tags: ["gal"] ,
+		description:
+			"少年來到夕渚鎮，得知「獸人」的存在已近一年。在這一年裏，他在夕渚鎮經歷了很多次相遇。",
+		link: "https://cabbage-soft.com/products/amachoco3/",
+		featured: true,
+	},
+	{
+		id: "GTAV",
+		name: "Grand Theft Auto V",
+		developer: "Rockstar Games",
+		category: "open-world",
+		status: "completed",
+		cover: "assets/games/gta5.png",
+		icon: "material-symbols:explore-outline-rounded",
+		rating: 4.9,
+		hours: 265,
+		platform: "PC",
+		year: "2013",
+		tags: ["Open World", "Urban", "Supernatural"],
+		description:
+			"體驗最暢銷的娛樂作品 Grand Theft Auto V 與 Grand Theft Auto 線上模式，現已升級為新世代，包括震撼人心的視覺效果、更快載入速度、3D 音效技術，以及更多，外加 GTA 線上模式玩家的專屬內容。",
+		link: "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_%E5%BC%B7%E5%8C%96%E7%89%88/",
+		featured: true,
+	}
+
 
 	
 
