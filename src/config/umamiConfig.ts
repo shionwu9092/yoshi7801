@@ -11,13 +11,13 @@ import { withUserConfig } from "../utils/config-overlay.ts";
  */
 export const umamiConfig: UmamiConfig = withUserConfig("umami", {
 	/** 全局 Umami 统计总开关：false 时完全不加载 oddmisc 运行时脚本与 DOM */
-	enable: false,
+	enable: true,
 	/** 读取公开分享统计时填写 */
-	shareUrl: "",
+	shareUrl: "https://umami.nekoyan.cv/share/oHyLp1UC2hMxhW8Q",
 	/** Umami Website ID；与 scriptUrl 同时填写时启用访问采集 */
-	websiteId: "",
+	websiteId: "bcda8d89-8a67-441e-9167-63ba247f232a",
 	/** Umami 采集脚本 URL；与 websiteId 同时填写时启用访问采集 */
-	scriptUrl: "",
+	scriptUrl: "https://umami.nekoyan.cv/script.js",
 });
 
 /**
