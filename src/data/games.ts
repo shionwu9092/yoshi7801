@@ -601,7 +601,26 @@ export const gamesData: GameItem[] = [
 			"體驗最暢銷的娛樂作品 Grand Theft Auto V 與 Grand Theft Auto 線上模式，現已升級為新世代，包括震撼人心的視覺效果、更快載入速度、3D 音效技術，以及更多，外加 GTA 線上模式玩家的專屬內容。",
 		link: "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_%E5%BC%B7%E5%8C%96%E7%89%88/",
 		featured: true,
-	}
+	},
+	{
+		id: "the legend of zelda ocarina of time",
+		name: "The Legend of Zelda: Ocarina of Time (2026 video game)",
+		developer: "Nintendo",
+		category: "Adventure",
+		status: "completed",
+		cover: "assets/games/OcarinaofTime.webp",
+		icon: "material-symbols:widgets-rounded",
+		rating: 5,
+		hours: 40,
+		platform: "Switch 2",
+		year: "2026",
+		tags: ["Adventure"],
+		description:
+			"本作保留1998年原版的遊戲玩法與劇情，玩家將操控主角林克，穿梭於不同時代的海拉魯王國，並擊敗邪惡的格魯德族國王加儂多夫。[遊戲採用第三人稱視角，玩家操控林克探索海拉魯世界。林克能使用劍與盾進行戰鬥，也可運用投射武器、炸彈及魔法等其他裝備與能力。本作更新了美術風格，《Game Informer》將其形容為「風格化寫實主義」。",
+		link: "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/?srsltid=AY6E963sHJ1RT2bOChni57AmYGfztqfKxuu7S-uhsulfJ_CJ4NgJ9xPl",
+		featured: true, 
+	},
+
 
 
 	
