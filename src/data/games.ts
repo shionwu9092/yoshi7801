@@ -620,6 +620,24 @@ export const gamesData: GameItem[] = [
 		link: "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/?srsltid=AY6E963sHJ1RT2bOChni57AmYGfztqfKxuu7S-uhsulfJ_CJ4NgJ9xPl",
 		featured: true, 
 	},
+	{
+		id: "櫻之詩 −於櫻之森上飛舞−",
+		name: "櫻之詩 −於櫻之森上飛舞−",
+		developer: "Makura",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/Sakuranouta.png",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.7,
+		hours:  40,
+		platform: "pc",
+		year: "2015",
+		tags: ["gal"] ,
+		description:
+			"榮獲多項獎項、由SCA-自打造的視覺小說名作，終於推出海外版，並以Full HD高畫質呈現！《櫻之詩》描述的是停滯不前的人，與毅然前行的人們的故事。",
+		link: "https://store.steampowered.com/app/4818880/%E6%AB%BB%E4%B9%8B%E8%A9%A9_%E6%96%BC%E6%AB%BB%E4%B9%8B%E6%A3%AE%E4%B8%8A%E9%A3%9B%E8%88%9E/",
+		featured: true,
+	}
 
 
 
