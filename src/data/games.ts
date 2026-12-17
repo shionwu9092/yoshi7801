@@ -637,7 +637,25 @@ export const gamesData: GameItem[] = [
 			"榮獲多項獎項、由SCA-自打造的視覺小說名作，終於推出海外版，並以Full HD高畫質呈現！《櫻之詩》描述的是停滯不前的人，與毅然前行的人們的故事。",
 		link: "https://store.steampowered.com/app/4818880/%E6%AB%BB%E4%B9%8B%E8%A9%A9_%E6%96%BC%E6%AB%BB%E4%B9%8B%E6%A3%AE%E4%B8%8A%E9%A3%9B%E8%88%9E/",
 		featured: true,
-	}
+	},
+	{
+		id: "向日葵的教会与漫长的暑假",
+		name: "向日葵的教会与漫长的暑假",
+		developer: "Makura",
+		category: "gal",
+		status: "completed",
+		cover: "assets/games/summer.jpg",
+		icon: "material-symbols:widgets-rounded",
+		rating: 4.5,
+		hours:  20,
+		platform: "pc",
+		year: "2013",
+		tags: ["gal"] ,
+		description:
+			"时隔八年，芦叶洋介回到了那个他曾度过或许是最重要时光的地方——坐落于绚丽琥珀色花丛中的那座小建筑——大星教堂。",
+		link: "https://store.steampowered.com/app/4838460/%E5%90%91%E6%97%A5%E8%91%B5%E7%9A%84%E6%95%99%E6%9C%83%E8%88%87%E6%BC%AB%E9%95%B7%E7%9A%84%E6%9A%91%E5%81%87/",
+		featured: true,
+	},
 
 
 
