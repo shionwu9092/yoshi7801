@@ -165,7 +165,23 @@ export const musicTracks: readonly TrackDescriptor[] = [
 		cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/81/6e/05816e97-59fa-da2e-faa1-550304d1bc89/198704389368_Cover.jpg/316x316bb.webp",
 		source: "assets/music/url/Promise.mp3",
 		duration: 304 ,
-	}
+	},
+	{
+		id: "REC",
+		title: "さくら、Reincarnation ",
+		artist: "佐咲紗花",
+		cover: "https://jetta.vgmtreasurechest.com/soundtracks/sakura-moyu.-as-the-nights-reincarnation-music-collection-2019/00%20Front%20small.jpg",
+		source: "assets/music/url/Reincarnation.mp3",
+		duration: 299 ,
+	},
+	{
+		id: "NGT",
+		title: "さくら、もゆ ",
+		artist: "夏和小",
+		cover: "https://jetta.vgmtreasurechest.com/soundtracks/sakura-moyu.-as-the-nights-reincarnation-music-collection-2019/00%20Front%20small.jpg",
+		source: "assets/music/url/Night.mp3",
+		duration: 340 ,
+	},
 
 
 
