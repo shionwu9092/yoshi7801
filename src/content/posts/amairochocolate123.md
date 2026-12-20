@@ -3,7 +3,7 @@ title: 巧可甜恋1,2,3 评价
 published: 2026-12-20
 description: 评价文。
 category: gal
-tags: [gal, 純白交響曲, steam]
+tags: [gal, 巧可甜恋, steam]
 image: cover/11.jpg
 pinned: false
 draft: false
